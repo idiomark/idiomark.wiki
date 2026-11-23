@@ -87,5 +87,8 @@ See the [full validation rules](https://github.com/idiomark/idiomark/blob/main/s
 - `linguistic_markers` — pronoun usage, hedging, absolutist language, concreteness
 - `communication_style` — question frequency, self-disclosure, task-vs-social orientation, conflict approach, explanation style
 - `cognitive_patterns` — thinking style, decision making, information processing, learning preference
+- `emotional_patterns` — baseline tone, expressiveness, emotional contagion, emotion word diversity
+- `social_dynamics` — leadership style, status orientation, in-group signals, humor targets
+- `_meta` — experimental field tracking: populated fields, per-field confidence, field sources (llm/statistical/manual/inferred), analyzer version
 
 All v2 dimensions are optional and designed to gather data on what features provide value.
